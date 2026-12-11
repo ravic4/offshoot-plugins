@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "offshoot": {
+      "type": "http",
+      "url": "https://app.offshoot.me/mcp"
+    }
+  }
+}

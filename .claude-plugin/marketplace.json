@@ -4,14 +4,14 @@
     "name": "Offshoot",
     "url": "https://www.offshoot.me"
   },
+  "metadata": {
+    "description": "Offshoot for Claude Code: save, branch, challenge and note your chats in your Offshoot Workspace."
+  },
   "plugins": [
     {
       "name": "offshoot",
       "source": "./plugins/offshoot",
-      "description": "Save, branch, challenge and take notes on your Claude Code chats in Offshoot."
+      "description": "Save, branch, challenge and take notes on your chats in Offshoot."
     }
-  ],
-  "metadata": {
-    "description": "Offshoot for Claude Code: save, branch, challenge and note your chats in your Offshoot Workspace."
-  }
+  ]
 }

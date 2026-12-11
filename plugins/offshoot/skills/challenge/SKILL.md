@@ -1,6 +1,6 @@
 ---
 name: challenge
-description: Challenge the last answer (or a claim) with other models through Offshoot to catch made-up or unsupported claims.
+description: Challenge the last answer (or a claim) with other models through Offshoot to catch made-up or unsupported claims. Use when the user asks to challenge, verify or cross-check an answer.
 argument-hint: "[claim or question to check]"
 ---
 Use the Offshoot tools (from the Offshoot plugin or the Offshoot connector, whichever is available). If no Offshoot tool is available, tell the user to run `/mcp` and sign in to Offshoot, or add it with `claude mcp add --transport http offshoot https://app.offshoot.me/mcp`.

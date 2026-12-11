@@ -1,8 +1,17 @@
 {
   "name": "offshoot",
   "version": "1.0.0",
-  "description": "Offshoot in Claude Code: save this chat to an Offshoot project, branch it to another model, challenge an answer with other models, add notes and open the project thread. Same Workspace as app.offshoot.me.",
-  "author": { "name": "Offshoot", "url": "https://www.offshoot.me" },
+  "description": "Offshoot in your coding assistant: save this chat to an Offshoot project, branch it to another model, challenge an answer with other models, add notes and open the project thread. Same Workspace as app.offshoot.me.",
+  "author": {
+    "name": "Offshoot",
+    "url": "https://www.offshoot.me"
+  },
   "homepage": "https://app.offshoot.me",
-  "keywords": ["research", "cross-model", "notes", "challenge", "branch"]
+  "keywords": [
+    "research",
+    "cross-model",
+    "notes",
+    "challenge",
+    "branch"
+  ]
 }

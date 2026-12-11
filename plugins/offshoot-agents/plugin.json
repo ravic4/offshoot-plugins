@@ -1,0 +1,25 @@
+{
+  "name": "offshoot",
+  "version": "1.0.0",
+  "description": "Offshoot in your coding assistant: save this chat to an Offshoot project, branch it to another model, challenge an answer with other models, add notes and open the project thread. Same Workspace as app.offshoot.me.",
+  "displayName": "Offshoot",
+  "author": {
+    "name": "Offshoot",
+    "url": "https://www.offshoot.me"
+  },
+  "homepage": "https://app.offshoot.me",
+  "repository": "https://github.com/ravic4/offshoot-plugins",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "cross-model",
+    "notes",
+    "challenge",
+    "branch"
+  ],
+  "suggestedPrompts": [
+    "Show Offshoot",
+    "Save this chat to Offshoot",
+    "Challenge that answer with other models"
+  ]
+}

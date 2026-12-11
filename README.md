@@ -1,39 +1,64 @@
-# Offshoot for Claude Code
+# Offshoot for coding assistants
 
-[Offshoot](https://www.offshoot.me) keeps your AI chats from Claude, ChatGPT and Gemini in projects, each with a living memo, tasks, margin notes and cross-model challenges. This plugin brings it into Claude Code.
+[Offshoot](https://www.offshoot.me) keeps your AI chats from Claude, ChatGPT and Gemini in projects, each with a living memo, tasks, margin notes and cross-model challenges. These plugins bring it into **Claude Code**, **OpenAI Codex** and **Google Antigravity**.
 
-## Install
+All three use the same account and the same projects as [app.offshoot.me](https://app.offshoot.me) and the Offshoot connector in Claude's chat. Anything you save shows up on the site within seconds.
+
+## Claude Code
 
 ```
-/plugin marketplace add ravic4/offshoot-claude
+/plugin marketplace add ravic4/offshoot-plugins
 /plugin install offshoot@offshoot
 ```
 
-The first time you use it, Claude Code asks you to sign in to Offshoot (Google, GitHub or email). Run `/mcp` if it doesn't.
+Commands: `/offshoot:show`, `/offshoot:save`, `/offshoot:branch`, `/offshoot:challenge`, `/offshoot:note`, `/offshoot:thread`.
 
-## Commands
+## OpenAI Codex
+
+```
+codex plugin marketplace add ravic4/offshoot-plugins
+codex plugin add offshoot@offshoot
+codex mcp login offshoot
+```
+
+Skills: `$offshoot-show`, `$offshoot-save`, `$offshoot-branch`, `$offshoot-challenge`, `$offshoot-note`, `$offshoot-thread` (type `$` or run `/skills`).
+
+## Google Antigravity
+
+```
+git clone https://github.com/ravic4/offshoot-plugins
+agy plugin install ./offshoot-plugins/plugins/offshoot-agents
+```
+
+Then run `/mcp` in Antigravity to sign in to Offshoot. Skills: `/offshoot-show`, `/offshoot-save`, `/offshoot-branch`, `/offshoot-challenge`, `/offshoot-note`, `/offshoot-thread`.
+
+## What each command does
 
 | Command | What it does |
 | --- | --- |
-| `/offshoot:show [project]` | Shows the project: stage, chats, memo, tasks, and what you can do next |
-| `/offshoot:save [project]` | Saves this conversation to a project, or to your Offshoot Inbox |
-| `/offshoot:branch [model:] question` | Takes a point of this chat to another model and saves the answer, linked to where it grew from |
-| `/offshoot:challenge [claim]` | Has other models check the last answer for made-up or unsupported claims |
-| `/offshoot:note text` | Adds a margin note to this chat in its project |
-| `/offshoot:thread [project]` | Gives you the link to the project's thread on app.offshoot.me |
+| show | Shows the project: stage, chats, memo, tasks, and what you can do next |
+| save | Saves this conversation to a project, or to your Offshoot Inbox |
+| branch | Takes a point of this chat to another model and saves the answer, linked to where it grew from |
+| challenge | Has other models check the last answer for made-up or unsupported claims |
+| note | Adds a margin note to this chat in its project |
+| thread | Gives you the link to the project's thread on app.offshoot.me |
 
 You can also just ask, for example "save this chat to Offshoot".
 
 ## How it works
 
-The plugin is only these commands plus the address of the Offshoot connector, `https://app.offshoot.me/mcp`. Everything you save goes to your own Offshoot account and shows up on [app.offshoot.me](https://app.offshoot.me) within seconds. Challenges and branches use the API keys you saved in Offshoot Settings. Offshoot has no access to your files. It only gets what Claude sends when you use a command or ask it to, such as the conversation you save.
+Each plugin is only these command texts plus the address of the Offshoot connector, `https://app.offshoot.me/mcp`. The first time, your assistant asks you to sign in to Offshoot (Google, GitHub or email). Challenges and branches use the API keys you saved in Offshoot Settings. Offshoot has no access to your files. It only gets what your assistant sends when you use a command or ask it to, such as the conversation you save.
 
-Already use Offshoot in Claude's chat? It's the same account and the same projects.
+## Without a plugin
 
-## Without the plugin
+Any of them can use the connector on its own:
 
 ```
 claude mcp add --transport http offshoot https://app.offshoot.me/mcp
+codex mcp add offshoot --url https://app.offshoot.me/mcp
+agy mcp add --type http offshoot https://app.offshoot.me/mcp
 ```
 
-That gives Claude Code the Offshoot tools without the commands.
+## For maintainers
+
+The plugins are generated from one list of commands: edit `tools/build.py`, then run `python3 tools/build.py`.

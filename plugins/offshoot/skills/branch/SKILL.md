@@ -1,6 +1,6 @@
 ---
 name: branch
-description: Branch a point of this conversation to another model (GPT, Gemini or Claude) with the user's own key, saved in Offshoot and linked to where it grew from.
+description: Branch a point of this conversation to another model (Claude, GPT or Gemini) with the user's own key, saved in Offshoot and linked to where it grew from. Use when the user asks to branch, fork or get a second model's take through Offshoot.
 argument-hint: "[model:] question"
 ---
 Use the Offshoot tools (from the Offshoot plugin or the Offshoot connector, whichever is available). If no Offshoot tool is available, tell the user to run `/mcp` and sign in to Offshoot, or add it with `claude mcp add --transport http offshoot https://app.offshoot.me/mcp`.

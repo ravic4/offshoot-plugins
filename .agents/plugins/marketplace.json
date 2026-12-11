@@ -1,0 +1,20 @@
+{
+  "name": "offshoot",
+  "interface": {
+    "displayName": "Offshoot"
+  },
+  "plugins": [
+    {
+      "name": "offshoot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/offshoot-agents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
