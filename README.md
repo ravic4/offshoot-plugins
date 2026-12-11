@@ -11,7 +11,7 @@ All three use the same account and the same projects as [app.offshoot.me](https:
 /plugin install offshoot@offshoot
 ```
 
-Commands: `/offshoot:show`, `/offshoot:save`, `/offshoot:branch`, `/offshoot:challenge`, `/offshoot:note`, `/offshoot:thread`.
+Commands: `/offshoot:show`, `/offshoot:save`, `/offshoot:branch`, `/offshoot:challenge`, `/offshoot:note`, `/offshoot:thread`, `/offshoot:new`.
 
 ## OpenAI Codex
 
@@ -21,7 +21,7 @@ codex plugin add offshoot@offshoot
 codex mcp login offshoot
 ```
 
-Skills: `$offshoot-show`, `$offshoot-save`, `$offshoot-branch`, `$offshoot-challenge`, `$offshoot-note`, `$offshoot-thread` (type `$` or run `/skills`).
+Skills: `$offshoot-show`, `$offshoot-save`, `$offshoot-branch`, `$offshoot-challenge`, `$offshoot-note`, `$offshoot-thread`, `$offshoot-new` (type `$` or run `/skills`).
 
 ## Google Antigravity
 
@@ -30,7 +30,7 @@ git clone https://github.com/ravic4/offshoot-plugins
 agy plugin install ./offshoot-plugins/plugins/offshoot-agents
 ```
 
-Then run `/mcp` in Antigravity to sign in to Offshoot. Skills: `/offshoot-show`, `/offshoot-save`, `/offshoot-branch`, `/offshoot-challenge`, `/offshoot-note`, `/offshoot-thread`.
+Then run `/mcp` in Antigravity to sign in to Offshoot. Skills: `/offshoot-show`, `/offshoot-save`, `/offshoot-branch`, `/offshoot-challenge`, `/offshoot-note`, `/offshoot-thread`, `/offshoot-new`.
 
 ## What each command does
 
@@ -42,6 +42,7 @@ Then run `/mcp` in Antigravity to sign in to Offshoot. Skills: `/offshoot-show`,
 | challenge | Has other models check the last answer for made-up or unsupported claims |
 | note | Adds a margin note to this chat in its project |
 | thread | Gives you the link to the project's thread on app.offshoot.me |
+| new | Starts a new Offshoot project from this conversation, with this chat as its first source |
 
 You can also just ask, for example "save this chat to Offshoot".
 
